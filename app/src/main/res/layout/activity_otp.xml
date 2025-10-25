@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="#E3F2FD"
+    tools:context=".OtpActivity">
+
+    <LinearLayout
+        android:id="@+id/container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="0dp">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:text="Verificación OTP"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Leyenda explicativa -->
+        <TextView
+            android:id="@+id/tvLeyendaOtp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hemos enviado un código de verificación al número con el que desea registrarse."
+            android:textSize="14sp"
+            android:textColor="#212121"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"/>
+
+        <!-- Contenedor horizontal para OTP -->
+        <LinearLayout
+            android:id="@+id/layoutOtpContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            android:weightSum="6">
+
+            <!-- OTP 1 -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="#1565C0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etOtp1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="#212121"
+                    android:fontFamily="sans-serif"
+                    android:textSize="20sp"
+                    android:inputType="number"
+                    android:maxLength="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- OTP 2 -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="#1565C0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etOtp2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="#212121"
+                    android:fontFamily="sans-serif"
+                    android:textSize="20sp"
+                    android:inputType="number"
+                    android:maxLength="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- OTP 3 -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="#1565C0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etOtp3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="#212121"
+                    android:fontFamily="sans-serif"
+                    android:textSize="20sp"
+                    android:inputType="number"
+                    android:maxLength="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- OTP 4 -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="#1565C0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etOtp4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="#212121"
+                    android:fontFamily="sans-serif"
+                    android:textSize="20sp"
+                    android:inputType="number"
+                    android:maxLength="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- OTP 5 -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="#1565C0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etOtp5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="#212121"
+                    android:fontFamily="sans-serif"
+                    android:textSize="20sp"
+                    android:inputType="number"
+                    android:maxLength="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- OTP 6 -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="#1565C0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etOtp6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="#212121"
+                    android:fontFamily="sans-serif"
+                    android:textSize="20sp"
+                    android:inputType="number"
+                    android:maxLength="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+
+        <!-- Botón Validar Código -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnValidarOtp"
+            android:layout_width="290dp"
+            android:layout_height="wrap_content"
+            android:text="Validar código"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="16dp"
+            app:cornerRadius="12dp"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:backgroundTint="#42A5F5"/>
+
+        <!-- Botón Reenviar Código -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReenviarOtp"
+            android:layout_width="290dp"
+            android:layout_height="wrap_content"
+            android:text="Reenviar código"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="16dp"
+            app:cornerRadius="12dp"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:backgroundTint="#0D47A1"/>
+
+        <!-- Botón Cancelar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancelarOtp"
+            android:layout_width="290dp"
+            android:layout_height="wrap_content"
+            android:text="Cancelar"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="16dp"
+            app:cornerRadius="12dp"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:backgroundTint="#0D47A1"/>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

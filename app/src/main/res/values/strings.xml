@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Reto1.0</string>
+    <string name="nombre_completo">Nombre completo</string>
+
+
+    <!-- Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="login_subtitle">Ingresa tus credenciales</string>
+    <string name="email_or_nickname_hint">Email o Nickname</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="remember_me">Recordarme</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="create_account">Crear cuenta nueva</string>
+
+    <!-- Registro -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_subtitle">Únete a nosotros</string>
+    <string name="full_name_hint">Nombre completo</string>
+    <string name="nickname_hint">Nickname</string>
+    <string name="email_hint">Email</string>
+    <string name="phone_hint">Teléfono (opcional)</string>
+    <string name="confirm_password_hint">Confirmar contraseña</string>
+    <string name="register_button">Registrarse</string>
+
+    <!-- OTP -->
+    <string name="otp_title">Verificar Código</string>
+    <string name="otp_subtitle">Ingresa el código de 6 dígitos</string>
+    <string name="verify_button">Verificar</string>
+    <string name="resend_code">Reenviar código</string>
+
+    <!-- Recovery -->
+    <string name="recover_title">Recuperar Contraseña</string>
+    <string name="recover_subtitle">Ingresa tu email</string>
+    <string name="send_code_button">Enviar Código</string>
+
+    <!-- New Password -->
+    <string name="new_password_title">Nueva Contraseña</string>
+    <string name="new_password_subtitle">Crea una contraseña segura</string>
+    <string name="new_password_hint">Nueva contraseña</string>
+    <string name="confirm_new_password_hint">Confirmar nueva contraseña</string>
+    <string name="change_password_button">Cambiar Contraseña</string>
+
+    <!-- Home -->
+    <string name="welcome_message">¡Bienvenido!</string>
+    <string name="my_profile">Mi Perfil</string>
+    <string name="settings">Configuración</string>
+    <string name="logout">Cerrar Sesión</string>
+
+    <!-- Mensajes -->
+    <string name="loading">Cargando...</string>
+    <string name="error_network">Error de conexión</string>
+    <string name="error_server">Error del servidor</string>
+    <string name="success_login">Inicio de sesión exitoso</string>
+    <string name="success_register">Registro exitoso</string>
+    <string name="success_verification">Verificación exitosa</string>
+    <string name="error_invalid_credentials">Usuario o contraseña incorrectos</string>
+    <string name="error_user_blocked">Usuario bloqueado temporalmente</string>
+    <string name="error_verification_required">Tu cuenta necesita verificación</string>
+
+    <!-- Validaciones -->
+    <string name="error_empty_email">Ingresa tu email</string>
+    <string name="error_empty_password">Ingresa tu contraseña</string>
+    <string name="error_invalid_email">Formato de email inválido</string>
+    <string name="error_password_too_short">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_passwords_not_match">Las contraseñas no coinciden</string>
+    <string name="error_empty_name">Ingresa tu nombre completo</string>
+    <string name="error_empty_nickname">Ingresa tu nickname</string>
+    <string name="error_invalid_nickname">Nickname inválido (3-20 caracteres, solo letras, números y _)</string>
+
+    <!-- Botones -->
+    <string name="cancel">Cancelar</string>
+    <string name="accept">Aceptar</string>
+    <string name="continue_text">Continuar</string>
+    <string name="back">Atrás</string>
+
+    <!-- Diálogos -->
+    <string name="logout_confirmation_title">Cerrar Sesión</string>
+    <string name="logout_confirmation_message">¿Estás seguro que deseas cerrar sesión?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+
+</resources>
